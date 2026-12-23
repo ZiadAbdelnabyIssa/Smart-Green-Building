@@ -1,0 +1,6 @@
+elapsed_s,reference_C,insulated_C,reference_minus_insulated_C,fan,servo_deg
+15,19.06,19.06,0.00,OFF,10
+16,19.12,19.06,0.06,OFF,10
+17,19.12,19.06,0.06,OFF,10
+18,19.12,19.06,0.06,OFF,10
+19,19.06,19.12,-0.06,OFF,10

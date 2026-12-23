@@ -7,6 +7,13 @@ How quickly do two rooms warm up under the same light when one has external insu
 ![Two model rooms on the workbench, with adjustable window slats on the insulated room at left](prototype.jpg)
 
 *Left — insulated room with four linked window slats. Right — plain plywood reference room.*
+## Prototype Demonstration
+
+A short demonstration of the Arduino-based prototype, servo-driven window shading, and automatic ventilation system.
+
+
+https://github.com/user-attachments/assets/268cfb5c-06b6-4918-a57a-36df37dff62f
+
 
 ## My contribution
 
